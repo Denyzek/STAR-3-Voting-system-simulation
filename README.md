@@ -2,7 +2,7 @@ This repository contains a reference implementation and simulation of the STAR-3
 
 The simulation utilizes modeled data based on the sociological grouping of Czech voters projected for 2025.
 
-The code is written in czech
+The code is written in czech.
 
 Project Goal
 The objective is to demonstrate how a multi-winner voting system (specifically 3-seat constituencies) can reduce political polarization by mathematically penalizing opinion extremes for the final seat allocation.
